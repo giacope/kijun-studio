@@ -1,0 +1,7 @@
+node_modules/
+dist/
+runtime/
+.env
+.amp/in/
+.amp/portals/
+__pycache__/

@@ -1,0 +1,6 @@
+{
+  "name": "@kijun/law",
+  "version": "1.0.0",
+  "type": "module",
+  "exports": "./index.tsx"
+}

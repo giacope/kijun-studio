@@ -1,0 +1,20 @@
+services:
+  worker-image:
+    build: { context: ., target: worker }
+    image: kijun-worker:local
+    entrypoint: ["true"]
+  studio:
+    build: { context: ., target: web }
+    depends_on: { worker-image: { condition: service_completed_successfully } }
+    ports: ["127.0.0.1:3000:3000"]
+    volumes: ["studio-data:/data", "/var/run/docker.sock:/var/run/docker.sock"]
+    environment:
+      DEMO_MODE: ${DEMO_MODE:-1}
+      ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY:-}
+      STUDIO_MODEL: ${STUDIO_MODEL:-}
+      SMTP_URL: ${SMTP_URL:-}
+      MAIL_FROM: ${MAIL_FROM:-}
+      CITY_MEMBERS: ${CITY_MEMBERS:-}
+      CITY_OWNER: ${CITY_OWNER:-}
+      PUBLIC_URL: ${PUBLIC_URL:-http://localhost:3000}
+volumes: { studio-data: {} }
