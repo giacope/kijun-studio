@@ -2,9 +2,9 @@
 
 **The AI software factory for local government.** Watch the 90-second demo:
 
-[![Kijun Studio — 90-second demo](docs/pitch-poster.jpg)](docs/kijun-pitch-90s.mp4)
+[![Kijun Studio — 90-second demo](https://raw.githubusercontent.com/giacope/kijun-studio/main/docs/pitch-poster.jpg)](https://github.com/giacope/kijun-studio/blob/main/docs/kijun-pitch-90s.mp4)
 
-[▶ Play the demo video (MP4, 89 s)](docs/kijun-pitch-90s.mp4)
+[▶ Play the demo video (MP4, 89 s)](https://github.com/giacope/kijun-studio/blob/main/docs/kijun-pitch-90s.mp4)
 
 A Japanese-first building-review workspace for Kamakura. A staff member describes a check, inspects the law and the model, verifies the executable version, then publishes it to colleagues. **Verification checks software behavior. It is not building approval.**
 
